@@ -1,0 +1,15 @@
+{
+  "name": "إنجازات الطالب الاحترافي",
+  "short_name": "إنجازاتي",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#e8a045",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5402/5402377.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
